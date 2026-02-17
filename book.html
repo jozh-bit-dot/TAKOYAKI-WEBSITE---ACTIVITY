@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+  <meta name="keywords" content="order takoyaki, hidden tako order" />
+  <meta name="description" content="Place an order for Hidden Tako takoyaki." />
+  <meta name="author" content="Jozh Patrick H. Salvino" />
+
+  <link rel="shortcut icon" href="images/favicon.png" type="">
+  <title>Hidden Tako | Order</title>
+
+  <link rel="stylesheet" type="text/css" href="css/bootstrap.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css" />
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/css/nice-select.min.css"
+    integrity="sha512-CruCP+TD3yXzlvvijET8wV5WxxEh5H8P4cmz0RFbKK6FlZ2sYl3AEsKlLPHbniXKSrDdFewhbmBK5skbdsASbQ=="
+    crossorigin="anonymous" />
+  <link href="css/font-awesome.min.css" rel="stylesheet" />
+  <link href="css/style.css" rel="stylesheet" />
+  <link href="css/responsive.css" rel="stylesheet" />
+</head>
+
+<body class="sub_page order_v2">
+  <div class="hero_area">
+    <div class="bg-box">
+      <img src="images/hero-bg.jpg" alt="">
+    </div>
+
+    <header class="header_section">
+      <div class="container">
+        <nav class="navbar navbar-expand-lg custom_nav-container ">
+          <a class="navbar-brand" href="index.html"><span>Hidden Tako</span></a>
+
+          <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent"
+            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class=""> </span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav mx-auto">
+              <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+              <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+              <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+              <li class="nav-item active"><a class="nav-link" href="book.html">Order <span class="sr-only">(current)</span></a></li>
+            </ul>
+            <div class="user_option">
+              <a href="book.html" class="order_online">Order Now</a>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+  </div>
+
+  <!-- ORDER SECTION -->
+  <section class="book_section layout_padding order_section_v2">
+    <div class="container">
+
+      <div class="heading_container heading_center mb-4">
+        <h2>Order / Reserve</h2>
+        <p class="mb-0">Send your details and we’ll confirm your order via message.</p>
+      </div>
+
+      <!-- Steps -->
+      <div class="order_steps text-center mb-4">
+        <span class="step_chip"><i class="fa fa-user"></i> 1) Your Details</span>
+        <span class="step_chip"><i class="fa fa-cutlery"></i> 2) Choose Flavor</span>
+        <span class="step_chip"><i class="fa fa-check"></i> 3) Confirm</span>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-lg-10">
+          <div class="order_card">
+            <div class="row no-gutters">
+
+              <!-- FORM -->
+              <div class="col-lg-7 p-4 p-md-5 order_form_col">
+                <h5 class="mb-3"><i class="fa fa-shopping-bag"></i> Place Your Order</h5>
+                <p class="small mb-4 order_hint">
+                  Tip: For spicy items, type your level (Genin / Chunin / Jonin) in <b>Order Notes</b>.
+                </p>
+
+                <div class="form_container">
+                  <form action="#">
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-user"></i> Full Name</label>
+                      <input type="text" class="form-control order_input" placeholder="e.g., Jozh Patrick Salvino" required />
+                    </div>
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-phone"></i> Contact Number</label>
+                      <input type="text" class="form-control order_input" placeholder="e.g., 09xx xxx xxxx" required />
+                    </div>
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-envelope"></i> Email (optional)</label>
+                      <input type="email" class="form-control order_input" placeholder="e.g., you@email.com" />
+                    </div>
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-truck"></i> Order Type</label>
+                      <select class="form-control nice-select wide order_select" required>
+                        <option value="" disabled selected>Select Order Type</option>
+                        <option>Pick-up</option>
+                        <option>Delivery (3rd party)</option>
+                        <option>Reserve a Table</option>
+                      </select>
+                    </div>
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-star"></i> Menu Item</label>
+                      <select class="form-control nice-select wide order_select" required>
+                        <option value="" disabled selected>Choose Menu Item</option>
+                        <option>Classic Leaf Tako (₱89)</option>
+                        <option>Cheese Rasengan Melt (₱109)</option>
+                        <option>Spicy Sharingan Heat (₱109)</option>
+                        <option>Katsu Crunch Tako (₱129)</option>
+                        <option>Teriyaki Kunai Glaze (₱129)</option>
+                        <option>Mozzarella Jutsu Pull (₱139)</option>
+                        <option>Seaweed Sage Classic (₱99)</option>
+                        <option>Volcano Summon Spice (₱139)</option>
+                      </select>
+                    </div>
+
+                    <div class="form-group">
+                      <label class="order_label"><i class="fa fa-comment"></i> Order Notes</label>
+                      <input type="text" class="form-control order_input"
+                        placeholder="e.g., Jonin spice, extra mayo, no bonito flakes" />
+                    </div>
+
+                    <div class="btn-box mt-4">
+                      <button type="submit" class="order_btn">
+                        <i class="fa fa-paper-plane"></i> Submit Order
+                      </button>
+                    </div>
+
+                    <p class="small mt-3 mb-0 order_disclaimer">
+                      By submitting, you agree that Hidden Tako will contact you to confirm availability and total price.
+                    </p>
+
+                  </form>
+                </div>
+              </div>
+
+              <!-- INFO PANEL -->
+              <div class="col-lg-5 p-4 p-md-5 order_info_col">
+                <h5 class="mb-3"><i class="fa fa-fire"></i> Best Sellers</h5>
+
+                <div class="info_item">
+                  <div class="info_title">Cheese Rasengan Melt</div>
+                  <div class="info_desc">Cheesy + creamy drizzle. Crowd favorite.</div>
+                </div>
+
+                <div class="info_item">
+                  <div class="info_title">Spicy Sharingan Heat</div>
+                  <div class="info_desc">Choose your spice level. Bold and addictive.</div>
+                </div>
+
+                <div class="info_item mb-4">
+                  <div class="info_title">Mozzarella Jutsu Pull</div>
+                  <div class="info_desc">Stuffed mozzarella for that cheese pull.</div>
+                </div>
+
+                <h5 class="mb-3"><i class="fa fa-info-circle"></i> Quick Order Guide</h5>
+                <ul class="order_list">
+                  <li><i class="fa fa-check"></i> Standard serving: <b>6 pcs</b></li>
+                  <li><i class="fa fa-check"></i> Add-ons: mayo / sauce / flakes</li>
+                  <li><i class="fa fa-check"></i> Pick-up time: 15–25 minutes</li>
+                  <li><i class="fa fa-check"></i> Location: Leaf District, Bacoor</li>
+                </ul>
+
+                <div class="order_badge mt-4">
+                  <i class="fa fa-leaf"></i> “Takoyaki Hidden in the Leaf”
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+  <!-- end order section -->
+
+  <footer class="footer_section">
+    <div class="container">
+      <div class="footer-info">
+        <p>&copy; <span id="displayYear"></span> Hidden Tako. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/jquery-3.4.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.0/dist/umd/popper.min.js"
+    integrity="sha384-Q6E9RHvbIyZFJoft+2mJbHaEWldlvI9IOYy5n3zV9zzTtmI3UksdQRVvoxMfooAo"
+    crossorigin="anonymous"></script>
+  <script src="js/bootstrap.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/owl.carousel.min.js"></script>
+  <script src="https://unpkg.com/isotope-layout@3.0.4/dist/isotope.pkgd.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-nice-select/1.1.0/js/jquery.nice-select.min.js"></script>
+  <script src="js/custom.js"></script>
+</body>
+
+</html>
